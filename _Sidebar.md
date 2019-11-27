@@ -1,4 +1,4 @@
-###### [BlenderFDS Wiki Home](https://github.com/firetools/blenderfds/wiki)
+###### [BlenderFDS Wiki Home STATIC URL TO MODIFY](https://github.com/firetools/blenderfds/wiki)
 
 ###### Getting Started
 
