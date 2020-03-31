@@ -1,6 +1,8 @@
 ### First, download BlenderFDS
 
-[Download the latest BlenderFDS distribution](https://github.com/firetools/blenderfds/releases/latest), and unzip it on your computer in any location.
+[Download the latest BlenderFDS distribution](https://github.com/firetools/blenderfds28x/releases/latest), and unzip it on your computer in any location.
+
+>: Older versions are available [here](https://github.com/firetools/blenderfds/releases/latest)
 
 After unzipping, you obtain a directory (eg. `BlenderFDS-v5.0.0`) containing:
 * `blenderfds.zip` add-on package,
