@@ -2,7 +2,7 @@
 
 [Download the latest BlenderFDS distribution](https://github.com/firetools/blenderfds/releases/latest), and unzip it on your computer in any location.
 
-After unzipping, you obtain a directory (eg. `BlenderFDS-v4.2.1`) containing:
+After unzipping, you obtain a directory (eg. `BlenderFDS-v5.0.0`) containing:
 * `blenderfds.zip` add-on package,
 * `examples` directory,
 * `syntax-highlight` directory for external text editors applications,
@@ -12,9 +12,9 @@ After unzipping, you obtain a directory (eg. `BlenderFDS-v4.2.1`) containing:
 
 ### Second, download and install Blender
 
-[Download Blender 2.79](https://www.blender.org/download/) and install it.
+[Download Blender](https://www.blender.org/download/) and install it.
 
->:warning: Beware that BlenderFDS is not guaranteed to work with Blender versions other than 2.79.
+>:warning: Beware that BlenderFDS is not guaranteed to work with Blender versions before than 2.80.
 
 ### Third, install BlenderFDS add-on package
 
@@ -26,7 +26,7 @@ Click on the `Install from File` button at the bottom of the `Blender User Prefe
 
 [[images/installing/02.png]]
 
-Browse to the BlenderFDS distribution directory (eg. `BlenderFDS-v4.1.0`) and select the `blenderfds.zip` add-on package for installation (do not unzip the `blenderfds.zip` add-on package in advance).
+Browse to the BlenderFDS distribution directory (eg. `BlenderFDS-v5.0.0`) and select the `blenderfds.zip` add-on package for installation (do not unzip the `blenderfds.zip` add-on package in advance).
 
 [[images/installing/03.png]]
 

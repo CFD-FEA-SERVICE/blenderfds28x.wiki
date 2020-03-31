@@ -6,6 +6,8 @@ BlenderFDS version number follows the `MAJOR`.`MINOR`.`MAINTENANCE` increments:
 It is recommended that you continually update maintenance releases, but update the minor release only with the start of new projects because some results might change.
 
 ***
+#### 2020-01-01: [BlenderFDS 5.0.0](https://github.com/firetools/blenderfds28x/releases/tag/v5.0.0)
+
 #### 2018-09-23: [BlenderFDS 4.3.0](https://github.com/firetools/blenderfds/releases/tag/v4.3.0)
 
 A new **minor** release is out. Even if `minor`, this release is **packed with new features**, developed during my six months visit at NIST as a guest researcher. A great *thank you* to all the friends there, it was an amazing stay both from a professional and personal point of view! And a lot of work is now laying ahead.
